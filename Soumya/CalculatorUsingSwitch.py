@@ -7,6 +7,6 @@ match op:
     case '-':
         print("Subtraction: ", a-b)
     case '*':
-            print("Multiplication: ", a*b)
+        print("Multiplication: ", a*b)
     case '/':
-            print("Division: ", a/b)
+        print("Division: ", a/b)
